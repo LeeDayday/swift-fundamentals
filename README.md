@@ -48,6 +48,7 @@
 | [Value Semantics & Mutation](./state-mutation/01-value-semantics-mutation) | Value type과 reference type의 상태 변경 차이를 이해하고, struct에서 `mutating`이 필요한 이유를 설명한다. |
 | [Property Observers](./state-mutation/02-property-observers) | `willSet`과 `didSet`의 실행 시점을 이해하고, 상태 변경 전후의 값을 구분한다. |
 | [inout & Exclusive Access](./state-mutation/03-inout-exclusive-access) | `inout`을 통해 호출자의 값을 변경하는 방식과 변경 중 exclusive access가 필요한 이유를 이해한다. |
+| [Copy-on-Write](./state-mutation/04-copy-on-write) | Value Semantics와 물리적인 메모리 복사를 구분하고, 저장 공간의 공유 여부에 따른 COW의 동작 원리를 이해한다. |
 
 ### Error & Control Flow
 
