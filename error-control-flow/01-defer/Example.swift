@@ -1,3 +1,4 @@
+// MARK: - Early Return
 func process(_ value: Int) {
     print("A")
 
@@ -14,3 +15,29 @@ func process(_ value: Int) {
 
 process(-1)
 print("E")
+
+// MARK: - Review: Nested Scope & LIFO
+
+func reviewScope() {
+    defer {
+        print("A")
+    }
+
+    print("B")
+
+    if true {
+        defer {
+            print("C")
+        }
+
+        print("D")
+    }
+
+    defer {
+        print("E")
+    }
+
+    print("F")
+}
+
+reviewScope()
