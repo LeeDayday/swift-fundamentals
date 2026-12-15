@@ -30,6 +30,7 @@
 | [Closure Capture & weak self](./memory-lifetime/01-closure-capture-weak-self) | Closure capture와 ARC의 관계를 이해하고, strong/weak reference가 객체의 lifetime에 미치는 영향을 판단한다. |
 | [weak & unowned](./memory-lifetime/02-weak-unowned) | `weak`과 `unowned`가 표현하는 lifetime 가정의 차이를 이해하고, 객체 간 생애주기 관계에 따라 적절한 참조 방식을 판단한다. |
 | [Closure Capture & Capture List](./memory-lifetime/04-capture-list)  | Capture List의 캡처 시점을 이해하고, 값 타입과 참조 타입의 캡처 방식 차이를 구분한다. |
+| [Escaping vs Non-escaping Closure](./memory-lifetime/05-escaping-closure) | `@escaping` 의 의미를 이해하고, 함수의 실행 범위와 클로저의 생명주기를 구분한다. |
 
 ### Concurrency
 
